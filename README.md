@@ -1,15 +1,6 @@
 # Dessert On Wheel
 
-Original static HTML / CSS / vanilla JavaScript website. No installation, dependencies or build step.
-
-## Preview
-Unzip the archive and open `index.html` in a browser, or serve the extracted root using `python -m http.server 8000` and open `http://localhost:8000`. A network connection is needed for Google Fonts, the embedded map, Instagram, WhatsApp and external directions.
-
-## Deploy to GitHub Pages
-1. Create or choose a GitHub repository.
-2. Upload the **contents** of this extracted directory to its root (not the directory as an extra nested folder). Commit the files to `main`.
-3. In Settings → Pages, choose Deploy from a branch → `main` → `/ (root)` → Save.
-4. Open the published Pages URL; verify the map, fonts, menu, contact and mobile navigation.
+Original static HTML / CSS / vanilla JavaScript website. 
 
 ## Files
 - `index.html`: homepage, category tabs, brand story, promos, gallery, hours, reviews, FAQ.
